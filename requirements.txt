@@ -1,0 +1,7 @@
+langchain-google-genai
+langgraph
+google-genai
+python-dotenv
+moviepy
+pillow
+elevenlabs
